@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>L2kapit</title>
+    <style>
+        body {
+            background-color: black;
+            color: white;
+            text-align: center;
+            font-family: Arial;
+        }
+        img {
+            width: 300px;
+            margin-top: 50px;
+        }
+        a {
+            display: block;
+            margin-top: 20px;
+            font-size: 24px;
+            color: gold;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Welcome to L2kapit</h1>
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Spoon.jpg" alt="Spoon">
+
+    <a href="https://L2kapit.com">L2kapit.com</a>
+
+</body>
+</html>
